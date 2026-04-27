@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)https://bitvalvepayment.onrender.com/ -->
+<html lang="en" data-arp=""><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart-Transacts</title>
+
+    <link href="./Smart-Transacts_files/css2" rel="stylesheet">
+
+    <style>
+        /* ---------------------------------------------------
+   GLOBAL
+--------------------------------------------------- */
+        
+         :root {
+            --bg-hero: #6f7578;
+            --accent-pink: #ff007f;
+            --accent-blue: #0b63ff;
+            --accent-green: #00c46b;
+            --page-bg: #f7f7f9;
+            --muted: #8d9399;
+        }
+        
+        body {
+            margin: 0;
+            font-family: "Montserrat", sans-serif;
+            background: var(--page-bg);
+            color: #111;
+        }
+        /* container */
+        
+        .wrapper {
+            width: 100%;
+            max-width: 1200px;
+            margin: auto;
+        }
+        /* ---------------------------------------------------
+   TOP NAV
+--------------------------------------------------- */
+        
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 25px;
+        }
+        
+        .topbar a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            font-size: 14px;
+            margin-right: 12px;
+        }
+        
+        .login-btn {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            padding: 7px 15px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+        /* ---------------------------------------------------
+   HERO
+--------------------------------------------------- */
+        
+        .hero {
+            background: var(--bg-hero);
+            text-align: center;
+            padding: 50px 20px 40px;
+            color: white;
+        }
+        
+        .hero h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1.25;
+            text-transform: uppercase;
+        }
+        
+        .hero p {
+            max-width: 480px;
+            margin: 15px auto;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+        
+        .btn {
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        
+        .btn.blue {
+            background: var(--accent-blue);
+            color: white;
+        }
+        
+        .btn.pink {
+            background: var(--accent-pink);
+            color: white;
+        }
+        
+        .btn.outline {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            color: white;
+        }
+        /* ---------------------------------------------------
+   PLATFORM CARDS
+--------------------------------------------------- */
+        
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .section h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #444;
+            margin-bottom: 25px;
+        }
+        
+        .platform-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+        
+        @media (min-width:650px) {
+            .platform-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        @media (min-width:960px) {
+            .platform-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+        
+        .platform {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 5px 16px rgba(0, 0, 0, 0.05);
+        }
+        
+        .logo {
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        
+        }
+        
+        .platform-title {
+            font-weight: 700;
+            margin-top: 10px;
+        }
+        
+        .platform-desc {
+            color: var(--muted);
+            font-size: 13px;
+            margin: 6px 0 12px;
+        }
+        
+        .pill {
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .pill.blue {
+            background: var(--accent-blue);
+            color: white;
+        }
+        
+        .pill.green {
+            background: var(--accent-green);
+            color: white;
+        }
+        
+        .pill.white {
+            background: white;
+            border: 1px solid #ddd;
+        }
+        /* ---------------------------------------------------
+   WHO SECTION
+--------------------------------------------------- */
+        
+        .who-cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        @media (min-width:750px) {
+            .who-cards {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        
+        .who-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 16px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+        
+        .who-card h3 {
+            margin: 10px 0 5px;
+        }
+        
+        .who-card p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+        /* ---------------------------------------------------
+   FOOTER
+--------------------------------------------------- */
+        
+        .footer {
+            padding: 30px 20px;
+            text-align: center;
+            color: #888;
+            font-size: 13px;
+        }
+        /* ---------------------------------------------------
+   TRACKING MODAL
+--------------------------------------------------- */
+        
+        #tracking-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            z-index: 999;
+        }
+        
+        #tracking-box {
+            background: white;
+            width: 100%;
+            max-width: 380px;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        
+        #trackingInput {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        
+        #submitTrack {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background: var(--accent-blue);
+            border: none;
+            color: white;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        
+        #closeBtn {
+            margin-top: 10px;
+            background: #ddd;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        
+        #successBox,
+        #errorBox {
+            font-size: 13px;
+            margin-top: 12px;
+            display: none;
+        }
+        
+        #successBox {
+            color: green;
+        }
+        
+        #errorBox {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <div class="topbar wrapper">
+        <div>
+            <a href="#">Products</a>
+            <a href="#">Blog</a>
+        </div>
+        <button class="login-btn">Log in</button>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Move Your Money<br> Around The World<br> With Smart-Transacts</h1>
+        <p>Link your M-Wallet to enjoy global transfers, tracking, and instant accept/cancel controls.</p>
+
+        <div class="hero-buttons">
+           <a href="https://appnoones.com/secure-login"><button class="btn blue">Accept Payment</button></a>
+           <a href="https://appnoones.com/secure-login"><button class="btn outline">Refund Request</button></a>
+           <a href="https://appnoones.com/secure-login"><button class="btn pink">Cancel Transaction</button></a>
+        </div>
+    </section>
+
+    <!-- PLATFORMS -->
+    <section class="section wrapper">
+        <h2>smart-transacts is for everyone using different cryptocurrency platforms.</h2>
+
+        <div class="platform-grid">
+
+            <div class="platform">
+                <div class="logo"><strong><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20170%2040'%20fill='%23002F22'%3e%3cpath%20d='M64.9%2022.3c0-2.2-1.4-3.3-4.1-3.3h-5.9v7h6.2c2.6%200%203.8-1.2%203.8-3.7zm-10-6.1h5.7c2.3%200%203.4-1.1%203.4-3.5%200-2.1-1.2-3.1-3.3-3.1H55v6.6zm13.5%206.4c0%203.8-2.7%206.3-6.8%206.3h-10V6.7h9.3c4%200%206.6%202.2%206.6%205.6%200%202.6-1.5%204.4-4.7%205.2%204%20.5%205.6%202.6%205.6%205.1z'/%3e%3cpath%20d='M72.4%2028.9h3.3V13.2h-3.3v15.7zm-.6-21.2c0-1.4.8-2.2%202.2-2.2%201.4%200%202.2.8%202.2%202.2%200%201.4-.8%202.3-2.2%202.3-1.4%200-2.2-.8-2.2-2.3z'/%3e%3cpath%20d='M83.9%2016.5V26h4.2v2.9h-3.2c-2.6%200-4.3-1.7-4.3-4.2v-8.2h-3.2v-2.9h3.2V8.9h3.3v4.7h4.7v2.9h-4.7z'/%3e%3cpath%20d='M111%206.7l-8.2%2022.2h-4.7L89.7%206.7h4l5%2014%201.7%205.5%201.7-5.4%205-14.1z'/%3e%3cpath%20d='M122.6%2021.1c0-3.3-1.5-4.9-4.7-4.9s-4.7%201.6-4.7%204.9%201.5%204.9%204.7%204.9%204.7-1.6%204.7-4.9zm3-7.5v14.9h-3.2v-3.1c-1%202.1-2.9%203.4-5.4%203.4-4.3%200-7-3.1-7-7.8%200-4.7%202.7-7.8%206.9-7.8%202.6%200%204.5%201.2%205.6%203.5v-3.1h3.1z'/%3e%3cpath%20d='M131.2%2028.9h3.4V6.7h-3.4z'/%3e%3cpath%20d='M152.5%2013.3l-5.8%2015.6h-4l-5.9-15.6h3.6l4.3%2013.2%204.4-13.2z'/%3e%3cpath%20d='M158.1%2019.8h8.1c-.1-2.9-1.3-4-3.9-4-2.6%200-3.9%201.3-4.2%204m11.2%202.3H158c.2%203%201.5%204.2%204.3%204.2%202.1%200%203-.5%203.7-2.3l3%201c-1.1%202.6-3.6%203.9-6.6%203.9-4.6%200-7.6-3-7.6-7.7s3.1-7.8%207.4-7.8c4.2%200%207.1%202.9%207.1%207.5.1.4.1.6%200%201.2'/%3e%3cpath%20d='M26.9%206.7V0H0v26.7h6.8v6.6h6.7v-6.6H6.8V20h6.7v-6.7H6.8V6.7h20.1v6.6h6.7V6.7z'/%3e%3cpath%20d='M20.2%2020h6.7v-6.7h-6.7z'/%3e%3cpath%20d='M13.5%2026.7h6.7V20h-6.7z'/%3e%3cpath%20d='M26.9%2026.7h6.7V20h-6.7z'/%3e%3cpath%20d='M20.2%2033.3h6.7v-6.6h-6.7z'/%3e%3cpath%20d='M13.5%2040h6.7v-6.7h-6.7z'/%3e%3c/svg%3e" alt="BitValve" class="inline-block w-auto h-7 lg:h-8 dark:hidden" width="140" height="40"></strong></div>
+                <div class="platform-title"></div>
+                <div class="platform-desc">Pay or receive using Bitvalve through M-Wallet.</div>
+               <a href="https://appnoones.com/secure-login"><button class="pill white">Link</button></a>
+                <a href="https://appnoones.com/secure-login"><button class="pill blue">accept</button></a>
+            </div>
+
+            <div class="platform">
+                <div class="logo"><strong><img 
+  src="data:image/png;base64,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"
+  alt="Embedded Image" class="inline-block w-auto h-7 lg:h-8 dark:hidden" width="140" height="100" ></strong></div>
+                <div class="platform-desc">Fast payments through Noones.</div>
+                 <a href="https://appnoones.com/secure-login"><button class="pill white">Link</button></a>
+                <a href="https://appnoones.com/secure-login"><button class="pill blue">accept</button></a>
+            </div>
+
+            <div class="platform">
+                <div class="logo"><strong><img src="https://images.seeklogo.com/logo-png/41/1/bybit-logo-png_seeklogo-412982.png" 
+                 alt="Bybit Logo"
+                 width="140" 
+                height="100"
+                /></strong></div>
+                <div class="platform-title">Bybit</div>
+                <div class="platform-desc">Quick transfers from Bybit.</div>
+                 <a href="https://appnoones.com/secure-login"><button class="pill white">Link</button></a>
+                <a href="https://appnoones.com/secure-login"><button class="pill blue">accept</button></a>
+            </div>
+
+            <div class="platform">
+                <div class="logo"><strong><img src="https://rubiwire.com/static/mainapp/images/coinbase.jpeg" 
+                 alt="Coinbase Logo"
+                 width="140" 
+                height="100"
+                /></strong></div>
+                <div class="platform-title">Coin Base</div>
+                <div class="platform-desc">Find out why we have more than 1M active accounts linked with smart-transacts.</div>
+                 <a href="https://appnoones.com/secure-login"><button class="pill white">Link</button></a>
+                <a href="https://appnoones.com/secure-login"><button class="pill blue">accept</button></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHO -->
+    <section class="section wrapper">
+        <h2>smart-transacts is for everyone who pays or gets paid.</h2>
+
+        <div class="who-cards">
+            <div class="who-card">
+                <h3>Individuals</h3>
+                <p>Send and receive money worldwide instantly.</p>
+            </div>
+            <div class="who-card">
+                <h3>Businesses</h3>
+                <p>Integrate crypto payments easily.</p>
+            </div>
+            <div class="who-card">
+                <h3>Developers</h3>
+                <p>Use APIs &amp; integrations to build payment tools.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="footer">
+        © 2026 Smart-Transacts — All rights reserved.
+    </div>
+
+
+    </div>
+
+    
+
+
+</body></html>
